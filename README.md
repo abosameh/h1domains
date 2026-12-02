@@ -2,7 +2,7 @@
 hackerone "in-scope" domains
 
 `python3 hackerone.py`
-## Domains with Bounties (Last Updated Tue Dec  1 08:11:32 UTC 2026)
+## Domains with Bounties (Last Updated Wed Dec  2 06:21:00 UTC 2026)
 ```
 rocketpay.coupang.com
 cmapi.coupang.kr
